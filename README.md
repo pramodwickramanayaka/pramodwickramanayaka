@@ -23,7 +23,7 @@
 
 <img align="right" width="280" src="https://arunapramod.dev/aruna.jpeg" alt="Aruna Pramod" />
 
-I'm an **HNDIT undergraduate at SLIATE, ANuradhapura**, building websites, Python tools and small apps. I use AI tools to move from idea to working product faster, and I improve with every project I ship.
+I'm an **HNDIT undergraduate at SLIATE, Anuradhapura**, building websites, Python tools and small apps. I use AI tools to move from idea to working product faster, and I improve with every project I ship.
 
 **Focus areas**
 - **Web development:** responsive sites with HTML, CSS and JavaScript; PHP and MySQL back-ends
