@@ -1,194 +1,98 @@
+<!-- ============ HEADER ============ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8f6bff,50:d16bff,100:ff6ec7&height=220&section=header&text=Hi,%20I'm%20Aruna%20Pramod%20👋&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=HNDIT%20Undergraduate%20at%20SLIATE%20·%20Sri%20Lanka%20🇱🇰&descSize=18&descAlignY=56" width="100%" alt="Header" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://arunapramod.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2600&pause=900&color=FF6EC7&center=true&vCenter=true&width=520&lines=Web+Developer+%F0%9F%92%BB;Python+Coder+%F0%9F%90%8D;Video+Editor+%F0%9F%8E%AC;UI%2FUX+Designer+%F0%9F%8E%A8;Arduino+Maker+%E2%9A%A1" alt="Typing SVG" />
+  </a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0E75B6,100:00D9FF&height=200&section=header&text=ARUNA%20PRAMOD&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Creator%20%7C%20Tech%20Enthusiast&descSize=16&descAlignY=60"/>
+<p align="center">
+  <a href="https://arunapramod.dev"><img src="https://img.shields.io/badge/Portfolio-arunapramod.dev-d16bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:uhgapwickramanayaka@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ff6ec7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.tiktok.com/@pramod_130k"><img src="https://img.shields.io/badge/TikTok-@pramod__130k-8f6bff?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Web+Developer+%F0%9F%8C%90;Creative+Video+Editor+%F0%9F%8E%AC;AI+Enthusiast+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9C%A8"/>
-
-<br/>
-
-<a href="https://arunapramod.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-<a href="https://github.com/pramodwickramanayaka">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-white?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="mailto:uhgapwickramanayaka@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=pramodwickramanayaka&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pramodwickramanayaka&label=Profile%20views&color=d16bff&style=flat-square" alt="Profile views" />
+</p>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ============ ABOUT ============ -->
+### 💜 About me
 
-```yaml
-name: Aruna Pramod
-location: Sri Lanka 🇱🇰
-education: Student at SLIATE
-role: Developer & Creative Creator
+<img align="right" width="300" src="https://arunapramod.dev/aruna.jpeg" alt="Aruna Pramod" />
 
-interests:
-  - Python Development
-  - Web Development
-  - Artificial Intelligence
-  - UI/UX Design
-  - Video Editing
-  - Technology
+- 🎓 **HNDIT Undergraduate** at **SLIATE**, Kurunegala
+- 💻 I turn ideas into working things: **websites, Python tools, Arduino experiments** and **short-form edits**
+- 🤖 I use **AI tools** to build faster and improve with every project I ship
+- 🎬 I also edit **gaming montages & TikTok videos** in After Effects
+- 🌱 Currently learning: **3D on the web (Three.js)** and better back-ends
+- 📫 Reach me at **uhgapwickramanayaka@gmail.com**
 
-motto: "Dream it. Build it. Improve it."
-```
+> ✨ *Dream it. Build it. Improve it.*
 
-I'm a passionate developer who enjoys creating modern websites, Python applications, and creative digital experiences.
-
-I love exploring new technologies, experimenting with AI-powered tools, and transforming ideas into real-world projects.
+<br clear="right"/>
 
 ---
 
-## ⚡ What I Do
+<!-- ============ TECH STACK ============ -->
+### 🧰 Tech stack
 
-<table>
-<tr>
-<td width="50%">
-
-### 🐍 Python Development
-
-Building desktop applications, automation tools, and useful Python projects.
-
-</td>
-<td width="50%">
-
-### 🌐 Web Development
-
-Creating modern, responsive websites using clean and maintainable code.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🎨 Creative Design
-
-Exploring UI/UX, modern interfaces, and digital experiences.
-
-</td>
-<td width="50%">
-
-### 🎬 Video Editing
-
-Creating engaging edits with creative transitions and visual effects.
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,php,nodejs,html,css,threejs,mysql,mongodb,cs&perline=10" alt="Languages and frameworks" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=arduino,ae,figma,git,github,vscodei=arduino,ae,pr,figma,git,github,vscode,windows&perline=8perline=6" alt="Tools" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+<!-- ============ PROJECTS ============ -->
+### 🚀 Featured projects
 
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,php,cs,js,html,css"/>
-
-### Frameworks & Databases
-
-<img src="https://skillicons.dev/icons?i=nodejs,bootstrap,mysql,mongodb"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,androidstudio,arduino"/>
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/pramodwickramanayaka">
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=pramodwickramanayaka&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-</a>
-
-
-<div align="center">
-
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs?username=pramodwickramanayaka&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  width="48%"
-  alt="Top Programming Languages"
-/>
-
-</div>
-
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=pramodwickramanayaka&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/pramodwickramanayaka/Python-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=Python-&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="Python-" />
+  </a>
+  <a href="https://github.com/pramodwickramanayaka/chanalecenter">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=chanalecenter&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="chanalecenter" />
+  </a>
+  <a href="https://github.com/pramodwickramanayaka/rathnayakasuperline">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=rathnayakasuperline&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="rathnayakasuperline" />
+  </a>
+  <a href="https://github.com/pramodwickramanayaka/MonthlyExpenseTracker-for-Boarding-Students-in-Excel">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=MonthlyExpenseTracker-for-Boarding-Students-in-Excel&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="Monthly Expense Tracker" />
+  </a>
+</p>
 
 ---
 
-## 🐍 Contribution Activity
+<!-- ============ STATS ============ -->
+### 📊 GitHub stats
 
-<div align="center">
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pramodwickramanayaka&show_icons=true&hide_border=true&count_private=true&bg_color=0c0612&title_color=ff6ec7&icon_color=d16bff&text_color=e9dcf5&ring_color=ff6ec7" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramodwickramanayaka&layout=compact&hide_border=true&bg_color=0c0612&title_color=ff6ec7&text_color=e9dcf5" alt="Top languages" />
+</p>
 
-<img src="https://raw.githubusercontent.com/pramodwickramanayaka/pramodwickramanayaka/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pramodwickramanayaka&hide_border=true&background=0c0612&ring=d16bff&fire=ff6ec7&currStreakLabel=ff6ec7&sideLabels=e9dcf5&currStreakNum=ffffff&sideNums=ffffff&dates=a08cb5&stroke=3a2350" alt="GitHub streak" />
+</p>
 
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://arunapramod.vercel.app">
-<img src="https://img.shields.io/badge/Website-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-<a href="https://linkedin.com/in/aruna-pramod">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/pramodwickramanayaka/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://tiktok.com/pramod_130k">
-<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
-</a>
-<a href="https://web.facebook.com/pramodwickramanayaka">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
-<a href="https://x.com/rebornpramod">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://discord.gg/aruna_pramod">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.paypal.com/ncp/payment/9XS3GPC58LUQC">
-<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/>
-</a>
-
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pramodwickramanayaka&bg_color=0c0612&color=e9dcf5&line=ff6ec7&point=d16bff&area=true&area_color=d16bff&hide_border=true&title_color=ff6ec7" alt="Contribution graph" />
+</p>
 
 ---
 
-<div align="center">
+<!-- ============ FOOTER ============ -->
+<p align="center">
+  <b>Got an idea? Let's build it.</b> 👉 <a href="https://arunapramod.dev">arunapramod.dev</a>
+</p>
 
-### ⚡ CODE. CREATE. INNOVATE. REPEAT.
-
-**Thanks for visiting my GitHub profile!**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0E75B6,100:050816&height=120&section=footer"/>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,50:d16bff,100:8f6bff&height=120&section=footer" width="100%" alt="Footer" />
+</p>
