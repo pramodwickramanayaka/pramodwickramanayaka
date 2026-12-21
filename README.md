@@ -1,98 +1,83 @@
-<!-- ============ HEADER ============ -->
+<!-- ======================= HEADER ======================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8f6bff,50:d16bff,100:ff6ec7&height=220&section=header&text=Hi,%20I'm%20Aruna%20Pramod%20👋&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=HNDIT%20Undergraduate%20at%20SLIATE%20·%20Sri%20Lanka%20🇱🇰&descSize=18&descAlignY=56" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1d3a,55:1e3a8a,100:2563eb&height=170&section=header&text=Aruna%20Pramod&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Developer%20%E2%80%A2%20Python%20%E2%80%A2%20Web%20%E2%80%A2%20Video&descSize=18&descAlignY=66&descColor=bfdbfe" width="100%" alt="Aruna Pramod" />
 </p>
 
 <p align="center">
   <a href="https://arunapramod.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2600&pause=900&color=FF6EC7&center=true&vCenter=true&width=520&lines=Web+Developer+%F0%9F%92%BB;Python+Coder+%F0%9F%90%8D;Video+Editor+%F0%9F%8E%AC;UI%2FUX+Designer+%F0%9F%8E%A8;Arduino+Maker+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=HNDIT+Undergraduate+at+SLIATE%2C+Sri+Lanka;Building+websites+and+Python+tools;Turning+ideas+into+working+products" alt="Intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://arunapramod.dev"><img src="https://img.shields.io/badge/Portfolio-arunapramod.dev-d16bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:uhgapwickramanayaka@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ff6ec7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.tiktok.com/@pramod_130k"><img src="https://img.shields.io/badge/TikTok-@pramod__130k-8f6bff?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://arunapramod.dev"><img src="https://img.shields.io/badge/Portfolio-arunapramod.dev-0d1117?style=flat-square&logo=googlechrome&logoColor=58a6ff&labelColor=161b22" alt="Portfolio" /></a>
+  <a href="mailto:uhgapwickramanayaka@gmail.com"><img src="https://img.shields.io/badge/Email-uhgapwickramanayaka%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=58a6ff&labelColor=161b22" alt="Email" /></a>
+  <a href="https://www.tiktok.com/@pramod_130k"><img src="https://img.shields.io/badge/TikTok-%40pramod__130k-0d1117?style=flat-square&logo=tiktok&logoColor=58a6ff&labelColor=161b22" alt="TikTok" /></a>
+  <img src="https://komarev.com/ghpvc/?username=pramodwickramanayaka&label=Views&color=2563eb&style=flat-square" alt="Profile views" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pramodwickramanayaka&label=Profile%20views&color=d16bff&style=flat-square" alt="Profile views" />
-</p>
+<br/>
 
----
+<!-- ======================= ABOUT ======================= -->
+## About
 
-<!-- ============ ABOUT ============ -->
-### 💜 About me
+<img align="right" width="280" src="https://arunapramod.dev/aruna.jpeg" alt="Aruna Pramod" />
 
-<img align="right" width="300" src="https://arunapramod.dev/aruna.jpeg" alt="Aruna Pramod" />
+I'm an **HNDIT undergraduate at SLIATE, Kurunegala**, building websites, Python tools and small apps. I use AI tools to move from idea to working product faster, and I improve with every project I ship.
 
-- 🎓 **HNDIT Undergraduate** at **SLIATE**, Kurunegala
-- 💻 I turn ideas into working things: **websites, Python tools, Arduino experiments** and **short-form edits**
-- 🤖 I use **AI tools** to build faster and improve with every project I ship
-- 🎬 I also edit **gaming montages & TikTok videos** in After Effects
-- 🌱 Currently learning: **3D on the web (Three.js)** and better back-ends
-- 📫 Reach me at **uhgapwickramanayaka@gmail.com**
+**Focus areas**
+- **Web development:** responsive sites with HTML, CSS and JavaScript; PHP and MySQL back-ends
+- **Python:** scripts, automation and database work with MySQL
+- **UI/UX:** clean layouts and interface mockups
+- **Hardware:** Arduino experiments connecting code to the real world
+- **Video:** short-form edits and motion work in After Effects
 
-> ✨ *Dream it. Build it. Improve it.*
+**Currently:** studying for my HNDIT and rebuilding [arunapramod.dev](https://arunapramod.dev)
 
 <br clear="right"/>
 
----
+<!-- ======================= STACK ======================= -->
+## Tech stack
 
-<!-- ============ TECH STACK ============ -->
-### 🧰 Tech stack
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,php,cs,html,css&theme=dark" height="36" alt="Languages" /> |
+| **Back-end & data** | <img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb&theme=dark" height="36" alt="Back-end" /> |
+| **Web & 3D** | <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="36" alt="Three.js" /> |
+| **Hardware** | <img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="36" alt="Arduino" /> |
+| **Design & video** | <img src="https://skillicons.dev/icons?i=figma,ae&theme=dark" height="36" alt="Design" /> |
+| **Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="36" alt="Workflow" /> |
+
+<!-- ======================= PROJECTS ======================= -->
+## Featured projects
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,php,nodejs,html,css,threejs,mysql,mongodb,cs&perline=10" alt="Languages and frameworks" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=arduino,ae,figma,git,github,vscodei=arduino,ae,pr,figma,git,github,vscode,windows&perline=8perline=6" alt="Tools" />
+  <a href="https://github.com/pramodwickramanayaka/Python-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=Python-&bg_color=0d1117&title_color=58a6ff&icon_color=2f81f7&text_color=c9d1d9&border_color=30363d" alt="Python-" /></a>
+  <a href="https://github.com/pramodwickramanayaka/chanalecenter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=chanalecenter&bg_color=0d1117&title_color=58a6ff&icon_color=2f81f7&text_color=c9d1d9&border_color=30363d" alt="chanalecenter" /></a>
+  <a href="https://github.com/pramodwickramanayaka/rathnayakasuperline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=rathnayakasuperline&bg_color=0d1117&title_color=58a6ff&icon_color=2f81f7&text_color=c9d1d9&border_color=30363d" alt="rathnayakasuperline" /></a>
+  <a href="https://github.com/pramodwickramanayaka/MonthlyExpenseTracker-for-Boarding-Students-in-Excel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=MonthlyExpenseTracker-for-Boarding-Students-in-Excel&bg_color=0d1117&title_color=58a6ff&icon_color=2f81f7&text_color=c9d1d9&border_color=30363d" alt="Monthly Expense Tracker" /></a>
 </p>
 
----
-
-<!-- ============ PROJECTS ============ -->
-### 🚀 Featured projects
+<!-- ======================= STATS ======================= -->
+## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/pramodwickramanayaka/Python-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=Python-&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="Python-" />
-  </a>
-  <a href="https://github.com/pramodwickramanayaka/chanalecenter">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=chanalecenter&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="chanalecenter" />
-  </a>
-  <a href="https://github.com/pramodwickramanayaka/rathnayakasuperline">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=rathnayakasuperline&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="rathnayakasuperline" />
-  </a>
-  <a href="https://github.com/pramodwickramanayaka/MonthlyExpenseTracker-for-Boarding-Students-in-Excel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pramodwickramanayaka&repo=MonthlyExpenseTracker-for-Boarding-Students-in-Excel&theme=transparent&hide_border=true&title_color=ff6ec7&icon_color=d16bff&text_color=c9b8da&bg_color=0c0612" alt="Monthly Expense Tracker" />
-  </a>
-</p>
-
----
-
-<!-- ============ STATS ============ -->
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pramodwickramanayaka&show_icons=true&hide_border=true&count_private=true&bg_color=0c0612&title_color=ff6ec7&icon_color=d16bff&text_color=e9dcf5&ring_color=ff6ec7" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramodwickramanayaka&layout=compact&hide_border=true&bg_color=0c0612&title_color=ff6ec7&text_color=e9dcf5" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pramodwickramanayaka&show_icons=true&count_private=true&bg_color=0d1117&title_color=58a6ff&icon_color=2f81f7&text_color=c9d1d9&border_color=30363d&ring_color=2f81f7" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramodwickramanayaka&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=pramodwickramanayaka&hide_border=true&background=0c0612&ring=d16bff&fire=ff6ec7&currStreakLabel=ff6ec7&sideLabels=e9dcf5&currStreakNum=ffffff&sideNums=ffffff&dates=a08cb5&stroke=3a2350" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=pramodwickramanayaka&background=0d1117&border=30363d&ring=2f81f7&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pramodwickramanayaka&bg_color=0c0612&color=e9dcf5&line=ff6ec7&point=d16bff&area=true&area_color=d16bff&hide_border=true&title_color=ff6ec7" alt="Contribution graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pramodwickramanayaka&bg_color=0d1117&color=c9d1d9&line=2f81f7&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&title_color=58a6ff" alt="Contribution graph" />
 </p>
 
----
+<!-- ======================= CONTACT ======================= -->
+## Let's work together
 
-<!-- ============ FOOTER ============ -->
-<p align="center">
-  <b>Got an idea? Let's build it.</b> 👉 <a href="https://arunapramod.dev">arunapramod.dev</a>
-</p>
+Open to internships, freelance web projects and collaborations.
+Reach me at **[uhgapwickramanayaka@gmail.com](mailto:uhgapwickramanayaka@gmail.com)** or through **[arunapramod.dev](https://arunapramod.dev)**.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,50:d16bff,100:8f6bff&height=120&section=footer" width="100%" alt="Footer" />
-</p>
+<p align="center"><sub><i>Dream it. Build it. Improve it.</i></sub></p>
